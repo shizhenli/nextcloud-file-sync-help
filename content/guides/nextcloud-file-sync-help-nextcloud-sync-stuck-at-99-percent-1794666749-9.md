@@ -13,9 +13,27 @@ categories:
 category_slug: "file-sync"
 ---
 
-## Troubleshooting
+## Check the client and server state
 
-You're running a self-hosted Nextcloud server and the Windows desktop client sits at 'waiting for sync' while local files remain unsent, and you need to know whether this is a transient pause or a real block. Start by opening the client's activity window and noting the exact status line and the last file name shown. If the status says 'waiting for sync' with no progress for more than two minutes and the file count is unchanged, treat it as a genuine stall rather than normal queuing. Next, check the server connection: open the client settings, confirm the account shows connected, and use the 'Check server' option if present. A timeout or certificate warning here points to the server or network, not the files. Then inspect the local sync folder for a file with a lock icon or a conflict marker; a single locked or conflicted file can hold the entire queue. If you find one, close any program using it and rename the conflict copy aside. Also verify free disk space on both the client drive and the server data volume; a full volume stops uploads silently. After these checks, run a verification test: create a small new text file in the sync root, wait sixty seconds, and confirm it appears on the server via the web interface. If it does, the queue has cleared. If it does not, restart the desktop client once and repeat. For a **nextcloud sync stuck at 99 percent** pattern where the last file never completes, remove that single file from the sync folder, let the queue drain, then copy it back. As a recovery note, if you renamed or moved files during diagnosis, restore them from the sync folder's previous state before resuming, and keep a local backup until one full sync completes. If the stall returns,
+You're running a self-hosted Nextcloud server and the Windows desktop client sits at 'waiting for sync' while local files remain unsent. First open the client's activity window and note the exact status line, file count, and last file name. If the status stays at waiting for more than two minutes with no change, treat it as a stall rather than normal queuing.
+
+Check the server connection from the same PC: open the Nextcloud web interface, confirm the account is connected, and check the target folder is present. A timeout or certificate warning points to the server or network, not the local file.
+
+## Protect the original before diagnosis
+
+Do not remove the stuck original file from a sync folder that is actively syncing. First copy it to a backup location **outside the sync root** and confirm the copy opens. Record its name, size, path, and the time it stopped moving. If you later need to isolate it, pause syncing first and keep the outside backup until a full sync and verification have completed.
+
+## Locate the blocking item from activity and logs
+
+Open the client's activity list and log (Settings > General > Logs or the debug archive). Look for the last repeated filename and for HTTP status codes such as 423 (locked) or 507 (insufficient storage). Do not delete or unlock a file merely because its name looks familiar; use the log evidence to decide whether the issue is a local lock, a server-side lock, storage, quota, or a network retry.
+
+## Verify with a separate small test file
+
+Create a new, independent small file such as `sync-test.txt` in the sync root; do not use the blocked original as the test. Watch the client activity and the web interface for at least two minutes. Confirm the test file appears in the server web interface with the expected size. If it uploads, the queue is moving and the original can be retried from its outside backup after pausing sync. If it does not, record the exact log timestamp and status code before changing anything else.
+
+## If the stall returns
+
+Restore the original from the outside backup only after confirming the test file synced. If the stall returns, keep the backup, export the client log/debug archive, and record the last filename, HTTP status, client version, and server quota/storage state. Then use the broader [client queue diagnosis](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/) or the [folder-specific guide](/guides/nextcloud-file-sync-help-nextcloud-folder-not-syncing-windows-1794666773-13/) before attempting another reset.
 
 ## Related guides
 
