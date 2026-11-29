@@ -23,9 +23,9 @@ Open the Nextcloud desktop client and click the system tray icon. Select the aff
 
 From the same Windows machine, open a browser and log in to your Nextcloud web interface. Navigate to the target folder and confirm you can upload a small test file manually. If the upload fails, the issue is server-side (permissions or storage). If it succeeds, return to the desktop client, right-click the folder, and choose 'Force sync now'. Watch for any change in status. A brief 'syncing' message followed by 'waiting' again suggests a local client cache problem.
 
-## Reset the local sync database
+## Reset the local sync database (only after backup)
 
-Close the Nextcloud client completely. In File Explorer, navigate to %APPDATA%\Nextcloud and rename the folder 'sync.db' to 'sync.db.old'. Restart the client. It will rebuild the database and attempt a fresh sync. This is your rollback point: if the client behaves worse, close it, delete the new sync.db, and rename sync.db.old back to sync.db.
+Close the Nextcloud client completely. The per-account sync journal is the hidden `.sync_*.db` file in the **root of the affected sync folder**, not a folder named `sync.db` under `%APPDATA%\Nextcloud`. Nextcloud's troubleshooting guidance identifies this per-account database as the local sync journal. Rename the file to `.sync_*.db.old`, restart the client, and let it create a fresh journal. Keep the old file until sync is confirmed because the next scan can take time. Do not delete local files. If the log does not show a database or CSync error, skip this reset and use the account reconnect step instead. For the broader client queue diagnosis, see [Nextcloud Client Stuck on Waiting for Sync: Clear the Stalled File Queue](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/). Official reference: [Nextcloud desktop troubleshooting](https://docs.nextcloud.com/server/latest/admin_manual/desktop/troubleshooting.html).
 
 ## Verification test
 

@@ -29,7 +29,7 @@ Look for files ending in "conflicted copy" in the sync folder. A conflict can bl
 
 ## Verification test
 
-Create a small text file inside the sync folder. Within a minute, the client should show it as uploading and then synced, and the file should appear in the web interface. If it does, sync is restored. If not, stop the client, rename the sync database folder to back it up, and restart to force a fresh index; this is your rollback point if the reset misbehaves. For hands-on help,
+Create a small text file inside the sync folder. Within a minute, the client should show it as uploading and then synced, and the file should appear in the web interface. If it does, sync is restored. If not, stop the client and back up its log first. For a database/CSync error, rename the hidden `.sync_*.db` file inside the root of the affected sync folder — not a `sync.db` folder under `%APPDATA%\Nextcloud` — and restart the client. Keep the renamed file as the rollback point. If there is no database error, remove and re-add the account without deleting local files. For the full queue diagnosis, see [Nextcloud Client Stuck on Waiting for Sync: Clear the Stalled File Queue](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/). Official reference: [Nextcloud desktop troubleshooting](https://docs.nextcloud.com/server/latest/admin_manual/desktop/troubleshooting.html). For hands-on help,
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
 

@@ -29,7 +29,13 @@ Create a small new text file inside the sync folder. Watch the client status for
 
 ## Rollback and recovery
 
-If you moved files out of the sync folder, move them back only after sync is confirmed working. If the client still stalls, disconnect the account in the desktop client, then reconnect it; this rebuilds the local sync database without touching server data. Keep a copy of any moved files until the client shows up to date. For further diagnosis,
+If you moved files out of the sync folder, move them back only after sync is confirmed working. If the client still stalls, disconnect the account in the desktop client, then reconnect it; this rebuilds the local sync database without touching server data. Keep a copy of any moved files until the client shows up to date. ## Related focused guides
+
+- [Folder-specific sync stall](/guides/nextcloud-file-sync-help-nextcloud-folder-not-syncing-windows-1794666773-13/)
+- [Shared-folder permissions and locks](/guides/nextcloud-file-sync-help-nextcloud-shared-folder-not-syncing-1794666736-7/)
+- [99 percent/final-file stall](/guides/nextcloud-file-sync-help-nextcloud-sync-stuck-at-99-percent-1794666749-9/)
+
+For further diagnosis,
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
 

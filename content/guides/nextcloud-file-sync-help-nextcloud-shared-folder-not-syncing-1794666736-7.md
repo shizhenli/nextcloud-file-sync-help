@@ -29,7 +29,7 @@ Create a small text file inside the shared folder on your PC. Watch the client s
 
 ## Rollback and recovery
 
-Before removing and re-adding the share, copy any unsent local files to a separate folder. If the rescan does not resolve the stall, restore those copies and pause sync to avoid data loss. For guided diagnosis,
+Before removing and re-adding the share, copy any unsent local files to a separate folder. If the rescan does not resolve the stall, restore those copies and pause sync to avoid data loss. For the broader client queue diagnosis, see [Nextcloud Client Stuck on Waiting for Sync: Clear the Stalled File Queue](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/). For guided diagnosis,
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
 
