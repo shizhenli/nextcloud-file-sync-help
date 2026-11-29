@@ -19,9 +19,9 @@ You are running a self-hosted Nextcloud with the Windows desktop client, and it 
 
 Open the Nextcloud desktop client and click the activity icon. Look at the sync status line. If it says waiting for sync with no active transfers, the client is not processing the queue. Next, open the server's web interface and confirm the target folder exists and is writable. A missing or read-only folder can leave the client waiting indefinitely. Also check the client's log for repeated connection errors or permission denials; those entries tell you whether the block is network, authentication, or filesystem related.
 
-## Isolate a stalled item without losing the original
+## Back up a copy without touching the original
 
-Do not move or remove the original file from a sync folder that is still actively syncing. First copy the suspected file to a backup outside the sync root and confirm the copy is readable. Then use the activity list and log to identify the exact pending item; pause sync before any move. Keep the outside backup until a full sync and verification finish. If the queue moves after the item is isolated, the item was the blocker; if it does not, continue with the test below.
+Leave the original file in place. Copy the suspected file to a backup outside the sync root and confirm the copy is readable. Use the activity list and log to identify the exact pending item; do not pause and move, isolate, or replace the original. Keep the backup for comparison and recovery until a full sync and the test below finish. If the queue moves after you inspect the log, use the independent test to confirm that sync is healthy.
 
 ## Verification test
 
@@ -29,7 +29,7 @@ Create a small, independent new file such as `sync-test.txt` inside the sync fol
 
 ## Rollback and recovery
 
-If you moved a copy out of the sync folder, restore it only after sync is confirmed working. If the client still stalls, disconnect the account in the desktop client, then reconnect it; this rebuilds the local sync database without touching server data. Keep a copy of any moved files until the client shows up to date.
+If the client still stalls, disconnect the account in the desktop client, then reconnect it; this rebuilds the local sync database without touching server data. Keep the outside backup copy until the client shows up to date, but leave the original in the sync folder throughout.
 
 ## Related focused guides
 

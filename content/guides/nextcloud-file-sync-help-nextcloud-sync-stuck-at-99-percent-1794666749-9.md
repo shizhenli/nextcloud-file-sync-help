@@ -21,7 +21,7 @@ Check the server connection from the same PC: open the Nextcloud web interface, 
 
 ## Protect the original before diagnosis
 
-Do not remove the stuck original file from a sync folder that is actively syncing. First copy it to a backup location **outside the sync root** and confirm the copy opens. Record its name, size, path, and the time it stopped moving. If you later need to isolate it, pause syncing first and keep the outside backup until a full sync and verification have completed.
+Do not remove the stuck original file from a sync folder that is actively syncing. First copy it to a backup location **outside the sync root** and confirm the copy opens. Record its name, size, path, and the time it stopped moving. Leave the original in place; the outside copy is only for comparison and recovery, not for replacing or isolating the live file.
 
 ## Locate the blocking item from activity and logs
 
@@ -29,11 +29,11 @@ Open the client's activity list and log (Settings > General > Logs or the debug 
 
 ## Verify with a separate small test file
 
-Create a new, independent small file such as `sync-test.txt` in the sync root; do not use the blocked original as the test. Watch the client activity and the web interface for at least two minutes. Confirm the test file appears in the server web interface with the expected size. If it uploads, the queue is moving and the original can be retried from its outside backup after pausing sync. If it does not, record the exact log timestamp and status code before changing anything else.
+Create a new, independent small file such as `sync-test.txt` in the sync root; do not use the blocked original as the test. Watch the client activity and the web interface for at least two minutes. Confirm the test file appears in the server web interface with the expected size. If it uploads, the queue is moving; leave the original where it is and keep the outside backup for comparison. If it does not, record the exact log timestamp and status code before changing anything else.
 
 ## If the stall returns
 
-Restore the original from the outside backup only after confirming the test file synced. If the stall returns, keep the backup, export the client log/debug archive, and record the last filename, HTTP status, client version, and server quota/storage state. Then use the broader [client queue diagnosis](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/) or the [folder-specific guide](/guides/nextcloud-file-sync-help-nextcloud-folder-not-syncing-windows-1794666773-13/) before attempting another reset.
+Leave the original in place; do not restore it from the outside copy. If the stall returns, keep the backup for comparison, export the client log/debug archive, and record the last filename, HTTP status, client version, and server quota/storage state. Then use the broader [client queue diagnosis](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/) or the [folder-specific guide](/guides/nextcloud-file-sync-help-nextcloud-folder-not-syncing-windows-1794666773-13/) before attempting another reset.
 
 ## Related guides
 
