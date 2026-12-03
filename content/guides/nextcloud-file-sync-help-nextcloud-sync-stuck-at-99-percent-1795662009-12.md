@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Sync Stuck at 99 Percent on Windows: Diagnose the Waiting for Sync Step"
 description: "Practical steps to diagnose a Nextcloud Windows desktop client stuck at 99 percent, showing 'waiting for sync' while local files remain unsent."
-seo_title: "Nextcloud Sync Stuck at 99 Percent: Fix Waiting for Sync"
+seo_title: "Nextcloud Sync Stuck at 99 Percent on Windows: Diagnose the Waiting for Sync Step"
 seo_description: "Practical steps to diagnose a Nextcloud Windows desktop client stuck at 99 percent, showing 'waiting for sync' while local files remain unsent."
 keywords:
   - "nextcloud sync stuck at 99 percent"

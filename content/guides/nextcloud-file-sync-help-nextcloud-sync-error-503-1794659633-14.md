@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Sync Error 503 After an Update: When the Desktop Client Can't Reach the Server"
 description: "Self-hosted Nextcloud Windows client showing nextcloud sync error 503 after an update? Follow these checks to diagnose the server-unreachable state and recover sync."
-seo_title: "Fix Nextcloud Sync Error 503 After Update (Windows Client)"
+seo_title: "Nextcloud Sync Error 503 After an Update: When the Desktop Client Can't Reach the Server"
 seo_description: "Self-hosted Nextcloud Windows client showing nextcloud sync error 503 after an update? Follow these checks to diagnose the server-unreachable state and recover sync."
 keywords:
   - "nextcloud sync error 503"

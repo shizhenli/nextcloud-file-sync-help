@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Missing from Windows Client: A Focused Fix"
 description: "A shared folder is absent from the Windows desktop client tree. Follow these focused checks to diagnose and restore the missing folder without guesswork."
-seo_title: "Nextcloud Shared Folder Not Syncing on Windows: Fix Missing Folder"
+seo_title: "Shared Folder Missing from Windows Client: A Focused Fix"
 seo_description: "A shared folder is absent from the Windows desktop client tree. Follow these focused checks to diagnose and restore the missing folder without guesswork."
 keywords:
   - "nextcloud shared folder not syncing"

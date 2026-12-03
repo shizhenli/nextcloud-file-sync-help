@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Client Waiting for Sync: A Controlled Diagnostic"
 description: "A practical guide to diagnose a self-hosted Nextcloud Windows desktop client stuck at waiting for sync, with checks, result interpretation, and a verification test."
-seo_title: "Fix Nextcloud Client Waiting for Sync on Windows"
+seo_title: "Nextcloud Windows Client Waiting for Sync: Controlled Reset"
 seo_description: "A practical guide to diagnose a self-hosted Nextcloud Windows desktop client stuck at waiting for sync, with checks, result interpretation, and a verification test."
 keywords:
   - "nextcloud client waiting for sync"

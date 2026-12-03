@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Sync Stuck at 99 Percent: Clear the Waiting for Sync State"
 description: "Troubleshoot a self-hosted Nextcloud Windows client stuck at waiting for sync with local files unsent. Step-by-step checks, verification, and recovery."
-seo_title: "Nextcloud Sync Stuck at 99 Percent: Fix Waiting for Sync"
+seo_title: "Nextcloud Sync Stuck at 99 Percent: Clear the Waiting for Sync State"
 seo_description: "Troubleshoot a self-hosted Nextcloud Windows client stuck at waiting for sync with local files unsent. Step-by-step checks, verification, and recovery."
 keywords:
   - "nextcloud sync stuck at 99 percent"

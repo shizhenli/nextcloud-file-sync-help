@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Large File Upload Fails Near Completion on Windows: A Step-by-Step Fix"
 description: "Troubleshoot a Nextcloud large file upload that stalls or restarts near the end on Windows by checking chunk size, server limits, and client logs, then verify with a test file."
-seo_title: "Fix Nextcloud Large File Upload Fails Near Completion on Windows"
+seo_title: "Nextcloud Large File Upload Fails Near Completion on Windows: A Step-by-Step Fix"
 seo_description: "Troubleshoot a Nextcloud large file upload that stalls or restarts near the end on Windows by checking chunk size, server limits, and client logs, then verify with a test file."
 keywords:
   - "nextcloud large file upload fails"

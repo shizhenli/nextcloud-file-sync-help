@@ -1,7 +1,7 @@
 ---
 title: "Waiting for Sync Won't Clear? Check Status, Permissions, and Conflicts"
 description: "Self-hosted Nextcloud Windows client stuck at 'waiting for sync' with local files unsent? Follow these checks on status, permissions, and conflicts to diagnose and recover."
-seo_title: "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts"
+seo_title: "Waiting for Sync Won't Clear? Check Status, Permissions, and Conflicts"
 seo_description: "Self-hosted Nextcloud Windows client stuck at 'waiting for sync' with local files unsent? Follow these checks on status, permissions, and conflicts to diagnose and recover."
 keywords:
   - "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts"

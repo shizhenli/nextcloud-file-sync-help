@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Server Not Reachable After Update: Restore Desktop Client Connectivity"
 description: "Self-hosted Nextcloud desktop client can't reach the server after an update, even though the web interface loads. Follow these checks to diagnose and restore sync."
-seo_title: "Fix Nextcloud Server Not Reachable After Update (Windows Client)"
+seo_title: "Nextcloud Server Not Reachable After Update: Restore Desktop Client Connectivity"
 seo_description: "Self-hosted Nextcloud desktop client can't reach the server after an update, even though the web interface loads. Follow these checks to diagnose and restore sync."
 keywords:
   - "nextcloud server not reachable after update"

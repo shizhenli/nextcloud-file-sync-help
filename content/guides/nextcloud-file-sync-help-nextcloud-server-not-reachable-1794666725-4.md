@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Server Not Reachable After an Update: Restore Desktop Client Access"
 description: "Self-hosted Nextcloud Windows client says server unreachable after an update, but web UI loads. Follow these checks to restore sync."
-seo_title: "Fix Nextcloud Server Not Reachable After Update (Windows Client)"
+seo_title: "Nextcloud Server Not Reachable After an Update: Restore Desktop Client Access"
 seo_description: "Self-hosted Nextcloud Windows client says server unreachable after an update, but web UI loads. Follow these checks to restore sync."
 keywords:
   - "nextcloud server not reachable"

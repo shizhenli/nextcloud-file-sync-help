@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Sync Error 503 After an Update: Restore Desktop Client Connectivity"
 description: "Resolve nextcloud sync error 503 after an update on Windows: check server status, verify client URL, test connectivity, and recover with a rollback if needed."
-seo_title: "Fix Nextcloud Sync Error 503 After Update (Windows Client)"
+seo_title: "Nextcloud Sync Error 503 After an Update: Restore Desktop Client Connectivity"
 seo_description: "Resolve nextcloud sync error 503 after an update on Windows: check server status, verify client URL, test connectivity, and recover with a rollback if needed."
 keywords:
   - "nextcloud sync error 503"

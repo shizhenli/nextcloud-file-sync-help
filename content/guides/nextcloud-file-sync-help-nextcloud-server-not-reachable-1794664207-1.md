@@ -1,7 +1,7 @@
 ---
 title: "Windows Client Can't Reach Nextcloud After Update: Check These Before Rolling Back"
 description: "Self-hosted Nextcloud Windows client shows server unreachable after an update while the web interface still loads. Follow these checks to diagnose and recover."
-seo_title: "Nextcloud Server Not Reachable After Update: Windows Client Fix"
+seo_title: "Windows Client Can't Reach Nextcloud After Update: Check These Before Rolling Back"
 seo_description: "Self-hosted Nextcloud Windows client shows server unreachable after an update while the web interface still loads. Follow these checks to diagnose and recover."
 keywords:
   - "nextcloud server not reachable"

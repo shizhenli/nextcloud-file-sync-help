@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Absent from Windows Client: A Controlled Diagnosis"
 description: "A shared folder is missing from your Nextcloud Windows client. Follow these checks to confirm whether the share is accepted, visible, and selected for sync."
-seo_title: "Nextcloud Shared Folder Not Syncing on Windows: Fix Missing Folder"
+seo_title: "Shared Folder Absent from Windows Client: A Controlled Diagnosis"
 seo_description: "A shared folder is missing from your Nextcloud Windows client. Follow these checks to confirm whether the share is accepted, visible, and selected for sync."
 keywords:
   - "nextcloud shared folder not syncing"

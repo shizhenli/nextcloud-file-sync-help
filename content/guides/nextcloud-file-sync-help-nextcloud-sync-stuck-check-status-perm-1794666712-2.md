@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts — Resolve Conflict File Creation"
 description: "Troubleshoot a self-hosted Nextcloud Windows client stuck at two-way sync conflict file creation. Check status, permissions, and conflicts to restore expected behavior."
-seo_title: "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts"
+seo_title: "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts — Resolve Conflict File Creation"
 seo_description: "Troubleshoot a self-hosted Nextcloud Windows client stuck at two-way sync conflict file creation. Check status, permissions, and conflicts to restore expected behavior."
 keywords:
   - "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts"

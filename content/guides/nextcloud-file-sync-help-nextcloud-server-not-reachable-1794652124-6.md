@@ -1,7 +1,7 @@
 ---
 title: "Nextcloud Server Not Reachable After an Update: A Step-by-Step Diagnosis"
 description: "After a Nextcloud update, the Windows desktop client reports the server is unreachable while the web interface still loads. Follow these checks to restore sync."
-seo_title: "Fix Nextcloud Server Not Reachable After Update (Windows Client)"
+seo_title: "Nextcloud Server Not Reachable After an Update: A Step-by-Step Diagnosis"
 seo_description: "After a Nextcloud update, the Windows desktop client reports the server is unreachable while the web interface still loads. Follow these checks to restore sync."
 keywords:
   - "nextcloud server not reachable"

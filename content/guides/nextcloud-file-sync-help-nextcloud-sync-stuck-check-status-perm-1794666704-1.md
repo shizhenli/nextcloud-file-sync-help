@@ -1,7 +1,7 @@
 ---
 title: "Windows Client Stuck on Waiting for Sync: Status, Permissions, and Conflict Checks"
 description: "Troubleshoot a Windows Nextcloud desktop client stuck at 'waiting for sync' by checking server status, folder permissions, and conflict files, with a verification test and rollback note."
-seo_title: "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts"
+seo_title: "Windows Client Stuck on Waiting for Sync: Status, Permissions, and Conflict Checks"
 seo_description: "Troubleshoot a Windows Nextcloud desktop client stuck at 'waiting for sync' by checking server status, folder permissions, and conflict files, with a verification test and rollback note."
 keywords:
   - "Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts"

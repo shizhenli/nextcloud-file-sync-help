@@ -1,7 +1,7 @@
 ---
 title: "Windows Client Can't Reach Nextcloud Server After Update: Fix It Now"
 description: "Self-hosted Nextcloud Windows client can't reach the server after an update? Follow these steps to diagnose and restore sync without losing data."
-seo_title: "Nextcloud Server Not Reachable After Update: Windows Client Fix"
+seo_title: "Windows Client Can't Reach Nextcloud Server After Update: Fix It Now"
 seo_description: "Self-hosted Nextcloud Windows client can't reach the server after an update? Follow these steps to diagnose and restore sync without losing data."
 keywords:
   - "nextcloud server not reachable"
