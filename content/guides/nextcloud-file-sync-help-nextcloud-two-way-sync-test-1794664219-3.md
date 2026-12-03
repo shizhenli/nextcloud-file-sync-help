@@ -27,8 +27,6 @@ Create a small test folder with one plain text file. Edit it only on the Windows
 
 After the test, delete the test folder. For real conflicts, open both copies, compare the intended changes, and save the correct version under the original name. Move the conflict copy to a backup folder before deleting it. If the client keeps generating conflict copies without dual edits, pause sync, check server and client clocks, then resume.
 
-If the pattern persists after these checks,
+If the pattern persists after these checks, [ask for help](/#consult) with your client log and the test results.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log and the test results.

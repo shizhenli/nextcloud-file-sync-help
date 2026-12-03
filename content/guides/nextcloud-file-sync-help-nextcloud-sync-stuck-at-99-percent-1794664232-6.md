@@ -6,6 +6,7 @@ seo_description: "Troubleshoot a self-hosted Nextcloud Windows desktop client th
 keywords:
   - "nextcloud sync stuck at 99 percent"
 date: 2026-11-21T14:43:13+08:00
+lastmod: 2026-11-29T21:11:29+08:00
 publishDate: 2026-11-21T14:43:13+08:00
 draft: false
 categories:

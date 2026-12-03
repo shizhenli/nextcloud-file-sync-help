@@ -29,8 +29,6 @@ Create a small test text file in a synced folder. Edit it on the PC, let sync fi
 
 ## Recovery note
 
-Before deleting any conflict copy, open both versions and copy the paragraphs you need into the intended file. Keep the conflict copy until the next successful sync, then remove it. If the pattern repeats,
+Before deleting any conflict copy, open both versions and copy the paragraphs you need into the intended file. Keep the conflict copy until the next successful sync, then remove it. If the pattern repeats, [ask for help](/#consult) with the sync log excerpt.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the sync log excerpt.

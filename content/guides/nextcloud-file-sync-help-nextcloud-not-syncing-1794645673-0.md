@@ -29,8 +29,6 @@ Create a small text file in the sync folder. Watch the client status for two min
 
 ## Rollback and recovery
 
-If changes make things worse, remove the sync folder from the client (not from disk) and re-add it. This forces a fresh sync without deleting local files. For persistent **nextcloud not syncing** issues,
+If changes make things worse, remove the sync folder from the client (not from disk) and re-add it. This forces a fresh sync without deleting local files. For persistent **nextcloud not syncing** issues, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

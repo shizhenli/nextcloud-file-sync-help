@@ -29,8 +29,6 @@ Create a small test file in your local sync folder. Watch the client status for 
 
 ## Rollback and recovery
 
-If the test file does not sync, remove the test file. Then, in the client settings, remove the account and re-add it using the same local folder. This resets the sync database without deleting your files. If the problem persists,
+If the test file does not sync, remove the test file. Then, in the client settings, remove the account and re-add it using the same local folder. This resets the sync database without deleting your files. If the problem persists, [ask for help](/#consult) with your log excerpt.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your log excerpt.

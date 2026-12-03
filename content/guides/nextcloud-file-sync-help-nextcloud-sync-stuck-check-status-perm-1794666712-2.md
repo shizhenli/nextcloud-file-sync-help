@@ -29,8 +29,6 @@ Create a small text file on the server and edit the same file locally. Wait for 
 
 ## Rollback and Recovery
 
-If you accidentally delete conflict files, restore them from the server's trash bin (Files > Deleted files) or your local backup. For persistent issues,
+If you accidentally delete conflict files, restore them from the server's trash bin (Files > Deleted files) or your local backup. For persistent issues, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

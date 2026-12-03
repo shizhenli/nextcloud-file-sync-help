@@ -30,8 +30,6 @@ Create a small test file on the PC, wait for the green check, then edit the same
 ## Rollback note
 Before deleting any conflict copy, move it to a local backup folder outside the sync root. If you later discover the wrong version was kept, restore that copy and repeat the reconciliation.
 
-If conflicts persist after these checks,
+If conflicts persist after these checks, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

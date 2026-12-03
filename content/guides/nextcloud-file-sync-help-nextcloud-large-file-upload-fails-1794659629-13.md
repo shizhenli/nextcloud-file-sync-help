@@ -29,8 +29,6 @@ Create a test file slightly larger than the one that failed, upload it through t
 
 ## Rollback and recovery
 
-Before changing php.ini, back up the original file. If the upload still fails after adjustments, restore the backup and revert the client chunk size to its previous value to avoid breaking other syncs. For persistent cases,
+Before changing php.ini, back up the original file. If the upload still fails after adjustments, restore the backup and revert the client chunk size to its previous value to avoid breaking other syncs. For persistent cases, [ask for help](/#consult) with your log excerpt. This approach resolves most cases of **nextcloud large file upload fails** without a full reinstall.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your log excerpt. This approach resolves most cases of **nextcloud large file upload fails** without a full reinstall.

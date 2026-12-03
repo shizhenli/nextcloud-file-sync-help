@@ -33,8 +33,6 @@ Create a small text file in the local sync folder. Watch the client activity: th
 
 ## Rollback and Recovery
 
-Before removing or re-adding the account, back up the local sync folder. Re-adding the account is reversible, but removing it can trigger a full re-download. If the problem persists after these steps,
+Before removing or re-adding the account, back up the local sync folder. Re-adding the account is reversible, but removing it can trigger a full re-download. If the problem persists after these steps, [ask for help](/#consult) with your log excerpt.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your log excerpt.

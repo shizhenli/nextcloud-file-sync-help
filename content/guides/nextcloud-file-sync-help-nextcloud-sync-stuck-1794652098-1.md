@@ -31,8 +31,6 @@ Create a small text file in the local sync folder. Watch the client's activity w
 
 ## Rollback and recovery
 
-Before making changes, back up the client's configuration folder at `%APPDATA%\Nextcloud`. If a restart or re-login does not resolve the stuck state, you can restore this backup to return to the previous client state. For guided recovery,
+Before making changes, back up the client's configuration folder at `%APPDATA%\Nextcloud`. If a restart or re-login does not resolve the stuck state, you can restore this backup to return to the previous client state. For guided recovery, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

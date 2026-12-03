@@ -29,8 +29,6 @@ Create a small test file in a synced folder. Edit it on the server, wait for the
 
 ## Resolve and recover
 
-Compare both versions, keep the intended content in the original filename, and delete the conflict copy. If you are unsure which edit to keep, copy both files to a backup folder before deleting anything. For persistent or unclear conflicts,
+Compare both versions, keep the intended content in the original filename, and delete the conflict copy. If you are unsure which edit to keep, copy both files to a backup folder before deleting anything. For persistent or unclear conflicts, [ask for help](/#consult) before removing files. Remember that **nextcloud conflict files** are safety copies, so recover from them rather than assuming data loss.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) before removing files. Remember that **nextcloud conflict files** are safety copies, so recover from them rather than assuming data loss.

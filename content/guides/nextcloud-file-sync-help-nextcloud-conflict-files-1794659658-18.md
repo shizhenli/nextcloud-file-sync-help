@@ -29,8 +29,6 @@ Create a small test document in a synced folder. Edit it on the PC, wait for the
 
 ## Recovery note
 
-Before deleting any conflict copy, move it to a local backup folder. If you resolve the wrong version, restore from the server's version history or your backup. For hands-on diagnosis,
+Before deleting any conflict copy, move it to a local backup folder. If you resolve the wrong version, restore from the server's version history or your backup. For hands-on diagnosis, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

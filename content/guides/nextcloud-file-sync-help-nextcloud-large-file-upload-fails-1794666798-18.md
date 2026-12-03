@@ -29,8 +29,6 @@ If an upload is stuck, cancel it in the client, delete the partial file from the
 
 ## When to escalate
 
-If adjusting chunk size and server limits does not resolve the failure, the issue may be a proxy buffering problem or a disk quota limit. For a guided diagnosis of your specific setup,
+If adjusting chunk size and server limits does not resolve the failure, the issue may be a proxy buffering problem or a disk quota limit. For a guided diagnosis of your specific setup, [ask for help](/#consult). This **nextcloud large file upload fails** scenario is often resolved by aligning client chunk size with server timeouts.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult). This **nextcloud large file upload fails** scenario is often resolved by aligning client chunk size with server timeouts.

@@ -29,11 +29,9 @@ Create a tiny text file and try uploading it to your personal root folder (not t
 
 ## Rollback and recovery
 
-If you changed folder permissions and uploads still fail, revert the permission change to avoid breaking other users' access. Then ask the folder owner or Nextcloud administrator to review the share settings and storage quota. For persistent **nextcloud upload permission denied** errors,
+If you changed folder permissions and uploads still fail, revert the permission change to avoid breaking other users' access. Then ask the folder owner or Nextcloud administrator to review the share settings and storage quota. For persistent **nextcloud upload permission denied** errors, [ask for help](/#consult) with the exact error text and folder path.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the exact error text and folder path.
 
 ## Verification test
 

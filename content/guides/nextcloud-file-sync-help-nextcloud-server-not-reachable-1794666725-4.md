@@ -31,8 +31,6 @@ Run `Test-NetConnection your-server -Port 443` in PowerShell. `TcpTestSucceeded 
 
 If the checks show the update altered the reverse proxy path, TLS termination, or trusted domains, restore the previous configuration from backup and restart the web server. This is a safe recovery step before deeper diagnosis.
 
-If the client still reports **nextcloud server not reachable** after these checks,
+If the client still reports **nextcloud server not reachable** after these checks, [ask for help](/#consult) with your client log and `status.php` output.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log and `status.php` output.

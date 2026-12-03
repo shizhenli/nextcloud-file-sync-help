@@ -35,8 +35,6 @@ Create a small text file in your local sync folder. Watch the tray icon—it sho
 
 If re-adding the account causes issues, you can restore the previous configuration by renaming the Nextcloud config folder (typically %APPDATA%\Nextcloud) before restarting. This resets client settings but leaves your synced files intact.
 
-If the client still shows **nextcloud sync client offline** after these steps,
+If the client still shows **nextcloud sync client offline** after these steps, [ask for help](/#consult) with your client log for a deeper review.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log for a deeper review.

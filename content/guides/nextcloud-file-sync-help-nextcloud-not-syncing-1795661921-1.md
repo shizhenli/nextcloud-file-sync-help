@@ -6,6 +6,7 @@ seo_description: "Self-hosted Nextcloud with Windows desktop client stuck at 'wa
 keywords:
   - "nextcloud not syncing"
 date: 2026-11-29T09:00:59+08:00
+lastmod: 2026-11-29T21:11:29+08:00
 publishDate: 2026-11-29T09:00:59+08:00
 draft: false
 categories:

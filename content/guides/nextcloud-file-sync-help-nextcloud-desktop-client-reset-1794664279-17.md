@@ -29,8 +29,6 @@ After re-adding the account, watch the tray icon. It should turn green or blue w
 
 ## Rollback Note
 
-If the reset causes problems, close the client and restore the backed-up %APPDATA%\Nextcloud folder to undo the changes. For persistent offline issues after a reset,
+If the reset causes problems, close the client and restore the backed-up %APPDATA%\Nextcloud folder to undo the changes. For persistent offline issues after a reset, [ask for help](/#consult) to diagnose server connectivity or certificate problems.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) to diagnose server connectivity or certificate problems.

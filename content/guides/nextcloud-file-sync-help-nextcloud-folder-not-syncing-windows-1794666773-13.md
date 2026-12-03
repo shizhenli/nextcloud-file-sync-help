@@ -6,6 +6,7 @@ seo_description: "Self-hosted Nextcloud Windows client stuck at 'waiting for syn
 keywords:
   - "nextcloud folder not syncing windows"
 date: 2026-11-25T12:00:59+08:00
+lastmod: 2026-11-29T20:28:54+08:00
 publishDate: 2026-11-25T12:00:59+08:00
 draft: false
 categories:
@@ -29,8 +30,6 @@ Close the Nextcloud client completely. The per-account sync journal is the hidde
 
 ## Verification test
 
-Create a new text file inside the affected local folder. Within 30 seconds, check the client tray icon: it should show 'syncing' then 'up to date'. Confirm the file appears in the web interface. If the client still shows 'waiting for sync', the problem is likely a **nextcloud folder not syncing windows** conflict between client version and server. For guided assistance,
+Create a new text file inside the affected local folder. Within 30 seconds, check the client tray icon: it should show 'syncing' then 'up to date'. Confirm the file appears in the web interface. If the client still shows 'waiting for sync', the problem is likely a **nextcloud folder not syncing windows** conflict between client version and server. For guided assistance, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

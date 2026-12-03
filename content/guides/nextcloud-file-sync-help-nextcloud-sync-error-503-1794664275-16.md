@@ -29,8 +29,6 @@ Remove and re-add the account in the desktop client using the working URL. If th
 
 ## Rollback and Recovery
 
-If the server itself returns 503 on status.php, roll back to the pre-update snapshot or backup, then reapply the update after confirming all services start. This is the safest recovery when a **nextcloud sync error 503** persists after the client is reconfigured. If you need a guided diagnosis,
+If the server itself returns 503 on status.php, roll back to the pre-update snapshot or backup, then reapply the update after confirming all services start. This is the safest recovery when a **nextcloud sync error 503** persists after the client is reconfigured. If you need a guided diagnosis, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ After correcting ownership or share rights, create a new text file locally and u
 
 Before changing ownership or share settings, note the original values so you can restore them if another user loses access. If a change makes things worse, revert to those values and retest with the same small file.
 
-If the folder still rejects uploads after these checks,
+If the folder still rejects uploads after these checks, [ask for help](/#consult) with the exact error text and the folder's share settings.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the exact error text and the folder's share settings.

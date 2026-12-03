@@ -29,8 +29,6 @@ After corrections, run the curl check again, then in the client settings click t
 
 ## Rollback note
 
-If the update introduced the fault, restore the previous server snapshot or reverse-proxy configuration, then reapply changes one at a time. For guided diagnosis,
+If the update introduced the fault, restore the previous server snapshot or reverse-proxy configuration, then reapply changes one at a time. For guided diagnosis, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

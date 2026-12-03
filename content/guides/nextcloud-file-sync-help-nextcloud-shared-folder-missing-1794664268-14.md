@@ -29,8 +29,6 @@ After applying the change, wait for the client to show a green checkmark. Open F
 
 ## Recovery note
 
-If you removed the sync connection and the folder still does not appear, do not delete local files. Re-add the connection and use selective sync to include the share. If the issue persists,
+If you removed the sync connection and the folder still does not appear, do not delete local files. Re-add the connection and use selective sync to include the share. If the issue persists, [ask for help](/#consult) with the client log and the share details. This resolves the **nextcloud shared folder missing** case only when the share exists server-side and the client scope is corrected.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the client log and the share details. This resolves the **nextcloud shared folder missing** case only when the share exists server-side and the client scope is corrected.

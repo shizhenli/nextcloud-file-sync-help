@@ -27,8 +27,6 @@ Create a small test folder and a plain text file inside it. Let it sync fully. E
 
 Compare the conflict copy with the original using a diff tool or by opening both. Copy the intended text into the main file, save, and let it sync. Then delete the conflict copy so it does not return. If you need to undo, restore the previous version from the server's Versions panel before deleting anything.
 
-If conflicts keep appearing without overlapping edits,
+If conflicts keep appearing without overlapping edits, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

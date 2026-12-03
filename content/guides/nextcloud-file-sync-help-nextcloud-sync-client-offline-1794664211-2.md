@@ -29,8 +29,6 @@ The client uses its own network stack. In Settings, check whether a proxy is con
 
 ## Reset and recover
 
-If settings are suspect, use the client's Remove account option, then re-add it. Before doing so, note your local sync folder path so you can reconnect the same folder and avoid re-downloading. If the problem persists, this is a **nextcloud sync client offline** condition that may need log review. For guided diagnostics,
+If settings are suspect, use the client's Remove account option, then re-add it. Before doing so, note your local sync folder path so you can reconnect the same folder and avoid re-downloading. If the problem persists, this is a **nextcloud sync client offline** condition that may need log review. For guided diagnostics, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

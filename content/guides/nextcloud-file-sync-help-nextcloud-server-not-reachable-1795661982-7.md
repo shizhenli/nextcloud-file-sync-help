@@ -35,8 +35,6 @@ If the update introduced a breaking change (e.g., new PHP version or stricter TL
 
 After re-adding the account, the client should show a green checkmark and begin syncing. If it still reports **nextcloud server not reachable**, gather the client log (Settings > Logs) and server error logs for further analysis.
 
-If these steps don't resolve the issue,
+If these steps don't resolve the issue, [ask for help](/#consult) from our support team.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) from our support team.

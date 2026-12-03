@@ -33,8 +33,6 @@ Create a small test file inside the shared folder using the web interface. Wait 
 
 ## Rollback and recovery
 
-If you changed sync settings, you can re-enable the folder in the client's settings without losing local data. Avoid deleting the local sync database unless instructed; instead, remove and re-add the account as a last resort, which preserves server data. For persistent cases,
+If you changed sync settings, you can re-enable the folder in the client's settings without losing local data. Avoid deleting the local sync database unless instructed; instead, remove and re-add the account as a last resort, which preserves server data. For persistent cases, [ask for help](/#consult) with your logs. A **nextcloud shared folder missing** from the client is usually a scope or permission issue, not data loss.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your logs. A **nextcloud shared folder missing** from the client is usually a scope or permission issue, not data loss.

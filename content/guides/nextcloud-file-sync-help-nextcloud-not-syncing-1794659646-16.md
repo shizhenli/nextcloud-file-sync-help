@@ -27,8 +27,6 @@ Create a small text file inside the synced folder. Watch the activity window for
 
 ## Rollback and recovery
 
-Before changing anything, copy the client log file to a safe location. If a configuration change makes things worse, remove and re-add the account in the client without deleting local data, then let it rescan. If the issue persists,
+Before changing anything, copy the client log file to a safe location. If a configuration change makes things worse, remove and re-add the account in the client without deleting local data, then let it rescan. If the issue persists, [ask for help](/#consult) with the log excerpt. For persistent **nextcloud not syncing** cases, include the exact status line and the last log entry so support can isolate the block.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the log excerpt. For persistent **nextcloud not syncing** cases, include the exact status line and the last log entry so support can isolate the block.

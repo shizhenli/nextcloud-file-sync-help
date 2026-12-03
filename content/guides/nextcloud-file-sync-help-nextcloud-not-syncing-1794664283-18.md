@@ -29,8 +29,6 @@ Create a small test file in the sync folder. Watch the client status for two min
 
 ## Rollback and recovery
 
-If renaming the folder caused problems, restore the original folder name and re-enable sync. Before making changes, export the client log for reference. For persistent **nextcloud not syncing** cases,
+If renaming the folder caused problems, restore the original folder name and re-enable sync. Before making changes, export the client log for reference. For persistent **nextcloud not syncing** cases, [ask for help](/#consult) with the log attached.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the log attached.

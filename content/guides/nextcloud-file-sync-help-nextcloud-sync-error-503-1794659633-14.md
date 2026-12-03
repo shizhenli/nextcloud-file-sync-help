@@ -31,8 +31,6 @@ Restart PHP-FPM and your web server, then rerun `curl -I https://your-nextcloud-
 
 If the update corrupted the backend, restore the previous Nextcloud version and database snapshot before retrying. Keep maintenance mode on during rollback to prevent partial syncs.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult) with your logs and update version.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your logs and update version.

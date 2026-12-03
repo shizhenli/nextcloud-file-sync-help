@@ -27,8 +27,6 @@ Create a small test folder and a plain text file inside it. Let it sync fully. T
 
 After the test, open the conflict file and compare line by line. Merge the intended content manually, save, and let it sync. Delete the conflict copy only after confirming the merged file is correct. If you need the previous state, restore the file from the server's version history before deleting anything.
 
-If conflicts persist on non-overlapping edits,
+If conflicts persist on non-overlapping edits, [ask for help](/#consult) with the client log and the test folder details.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the client log and the test folder details.

@@ -29,8 +29,6 @@ Create a new text file in the sync folder, let it sync, then edit it on the serv
 
 ## Rollback and recovery
 
-Before deleting any conflict file, open both versions and copy the intended text into the main file. Then delete the conflict copy. If you are unsure which version is correct, restore the file from the Nextcloud web interface's version history. For persistent cases,
+Before deleting any conflict file, open both versions and copy the intended text into the main file. Then delete the conflict copy. If you are unsure which version is correct, restore the file from the Nextcloud web interface's version history. For persistent cases, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

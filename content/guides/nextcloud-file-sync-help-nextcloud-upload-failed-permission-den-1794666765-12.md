@@ -29,8 +29,6 @@ After the fix, log in to Nextcloud in a browser and upload a small file directly
 
 ## Rollback and recovery
 
-If you changed folder permissions and uploads still fail, restore the previous permissions to avoid breaking other users, then collect the client log and server log for the exact timestamp. If you cannot identify the cause,
+If you changed folder permissions and uploads still fail, restore the previous permissions to avoid breaking other users, then collect the client log and server log for the exact timestamp. If you cannot identify the cause, [ask for help](/#consult) with the error text and folder path. This resolves the specific **nextcloud upload failed permission denied** case without affecting other folders.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the error text and folder path. This resolves the specific **nextcloud upload failed permission denied** case without affecting other folders.

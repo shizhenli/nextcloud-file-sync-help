@@ -37,8 +37,6 @@ Create a small test file inside the shared folder via the web interface. Within 
 
 ## Rollback and recovery
 
-If enabling selective sync causes duplicates or sync errors, disable the folder again and remove only the local copy, never the server copy. Then re-enable it after the client settles. For persistent cases,
+If enabling selective sync causes duplicates or sync errors, disable the folder again and remove only the local copy, never the server copy. Then re-enable it after the client settles. For persistent cases, [ask for help](/#consult) with your log excerpt.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your log excerpt.

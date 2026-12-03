@@ -29,8 +29,6 @@ Create a small test file named sync-test.txt in your local sync folder. Watch th
 
 ## Recovery and rollback
 
-Before changing anything, copy the client's log file and note your sync folder path. In the client, pause sync, then resume it. If that fails, remove the account and re-add it, pointing to the same local folder. Do not delete local files. If the problem persists, this is a **nextcloud sync stuck** condition that may need server-side lock inspection. For guided help,
+Before changing anything, copy the client's log file and note your sync folder path. In the client, pause sync, then resume it. If that fails, remove the account and re-add it, pointing to the same local folder. Do not delete local files. If the problem persists, this is a **nextcloud sync stuck** condition that may need server-side lock inspection. For guided help, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

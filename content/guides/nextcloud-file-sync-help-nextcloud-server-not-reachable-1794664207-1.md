@@ -31,8 +31,6 @@ Create a small test file in a local sync folder and watch the client status. If 
 
 ## If it still fails
 
-If the client remains unable to connect, treat it as a **nextcloud server not reachable** condition and pause syncing to avoid conflict copies. Keep a copy of the client's log and your server's web service logs. If a server-side change caused the break, restore the previous configuration or server snapshot, then reapply the update in a controlled window. For guided diagnosis,
+If the client remains unable to connect, treat it as a **nextcloud server not reachable** condition and pause syncing to avoid conflict copies. Keep a copy of the client's log and your server's web service logs. If a server-side change caused the break, restore the previous configuration or server snapshot, then reapply the update in a controlled window. For guided diagnosis, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

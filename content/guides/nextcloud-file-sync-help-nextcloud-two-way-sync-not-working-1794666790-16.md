@@ -31,8 +31,6 @@ Before resetting, back up any conflict files you want to keep. Remove the folder
 
 If you already have conflict copies, open both versions and manually merge the intended content, then delete the conflict file. Do not delete the original until you confirm the merged version is correct.
 
-If these steps do not resolve your **nextcloud two way sync not working** issue,
+If these steps do not resolve your **nextcloud two way sync not working** issue, [ask for help](/#consult) with your client log and conflict filenames.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log and conflict filenames.

@@ -31,8 +31,6 @@ Create a small text file in the sync folder. Watch the client status change from
 
 ## Rollback and recovery
 
-If the test fails, pause syncing, rename the local sync folder as a backup, and set up a fresh sync to a new local folder. Do not delete the original until the new sync completes. For guided diagnosis,
+If the test fails, pause syncing, rename the local sync folder as a backup, and set up a fresh sync to a new local folder. Do not delete the original until the new sync completes. For guided diagnosis, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

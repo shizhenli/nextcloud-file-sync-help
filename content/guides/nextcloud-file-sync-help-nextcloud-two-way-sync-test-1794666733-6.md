@@ -27,8 +27,6 @@ Create a small text file in a test folder and let it sync fully. Edit it on the 
 
 Keep the conflict copy until you have compared both versions. Rename the intended file, delete the unwanted copy, and let the client sync the result. If you need the earlier state, restore it from the server's file versions panel rather than re-editing blindly.
 
-If the test still produces unexpected results,
+If the test still produces unexpected results, [ask for help](/#consult) with the activity log excerpt and file names.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the activity log excerpt and file names.

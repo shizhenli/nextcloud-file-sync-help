@@ -35,8 +35,6 @@ Create a small text file and upload it into the target folder through the web in
 
 If you changed ownership or share settings and the problem worsens, restore the previous owner or share permissions before continuing. Record the original values first so recovery is straightforward.
 
-If the error persists after these checks,
+If the error persists after these checks, [ask for help](/#consult) with the folder path and the exact error text.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the folder path and the exact error text.

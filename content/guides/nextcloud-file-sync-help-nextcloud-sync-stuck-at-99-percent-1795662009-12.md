@@ -29,8 +29,6 @@ Create a small test file in the same local folder and watch the client. If the t
 
 ## Rollback and Recovery
 
-Before deleting anything, copy the stuck file to a backup folder outside the sync tree. If the client remains stuck after a restart, remove the file from the sync folder, let the queue clear, then copy it back in smaller parts. If these checks do not resolve it,
+Before deleting anything, copy the stuck file to a backup folder outside the sync tree. If the client remains stuck after a restart, remove the file from the sync folder, let the queue clear, then copy it back in smaller parts. If these checks do not resolve it, [ask for help](/#consult) with the log excerpt.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the log excerpt.

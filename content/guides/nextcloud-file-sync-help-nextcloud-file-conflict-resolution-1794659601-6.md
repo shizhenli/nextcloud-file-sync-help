@@ -27,8 +27,6 @@ Create a small text file named `sync-test.txt` in a synced folder. Edit it local
 ## Recover the intended version
 Before deleting any conflict copy, open both files and copy the correct paragraphs into one. Rename the losing copy with a `.bak` suffix and keep it for one week. If you overwrite the wrong version, restore it from the Files version history in the web interface.
 
-If conflicts persist after these checks,
+If conflicts persist after these checks, [ask for help](/#consult) with your client log and both timestamps.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log and both timestamps.

@@ -35,8 +35,6 @@ Create a small text file in your local sync folder. Watch the tray icon: it shou
 
 If changes made things worse, revert the server URL and proxy settings to their previous values, then restart the client. As a last resort, remove and re-add the account; local files remain, but let the initial sync finish before editing.
 
-If the icon stays offline after these checks,
+If the icon stays offline after these checks, [ask for help](/#consult) with your client log.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log.

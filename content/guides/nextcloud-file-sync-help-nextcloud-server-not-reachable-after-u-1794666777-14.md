@@ -33,8 +33,6 @@ After re-adding the account, confirm the client shows a green check and that a s
 
 ## Rollback and Recovery
 
-If the update introduced the failure, restore your pre-update server backup or revert the reverse-proxy configuration. Keep the old client profile until sync is confirmed. For guided recovery,
+If the update introduced the failure, restore your pre-update server backup or revert the reverse-proxy configuration. Keep the old client profile until sync is confirmed. For guided recovery, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

@@ -6,6 +6,7 @@ seo_description: "Troubleshoot a self-hosted Nextcloud Windows client stuck at '
 keywords:
   - "nextcloud shared folder not syncing"
 date: 2026-11-24T11:01:02+08:00
+lastmod: 2026-11-29T20:59:59+08:00
 publishDate: 2026-11-24T11:01:02+08:00
 draft: false
 categories:
@@ -35,8 +36,6 @@ Create a small, independent file in the same shared folder **on your PC** and wa
 
 ## Rollback and recovery
 
-Before removing and re-adding the share, copy any unsent local files to a separate folder outside the sync root. If the rescan does not resolve the stall, restore those copies and pause sync to avoid data loss. For the broader client queue diagnosis, see [Nextcloud Client Stuck on Waiting for Sync: Clear the Stalled File Queue](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/). For guided diagnosis,
+Before removing and re-adding the share, copy any unsent local files to a separate folder outside the sync root. If the rescan does not resolve the stall, restore those copies and pause sync to avoid data loss. For the broader client queue diagnosis, see [Nextcloud Client Stuck on Waiting for Sync: Clear the Stalled File Queue](/guides/nextcloud-file-sync-help-nextcloud-not-syncing-1795661921-1/). For guided diagnosis, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

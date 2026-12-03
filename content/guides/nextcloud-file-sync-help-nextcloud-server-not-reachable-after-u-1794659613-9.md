@@ -31,8 +31,6 @@ Create a new local Windows user account, install the desktop client there, and a
 
 If the update changed TLS certificates or proxy rules, restore the previous configuration from your backup before making further client changes. Keep the old client profile until sync is confirmed.
 
-If these checks do not resolve the **nextcloud server not reachable after update**,
+If these checks do not resolve the **nextcloud server not reachable after update**, [ask for help](/#consult) with your client log and the curl output.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log and the curl output.

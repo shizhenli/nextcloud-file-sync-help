@@ -29,8 +29,6 @@ Create a small text file inside the affected folder. Wait two minutes. If the cl
 
 ## Recovery and rollback
 
-If the stall persists, pause sync, rename the local folder, and let the client recreate it, then copy files back in small batches. Keep the renamed folder until sync completes so you can roll back. For a persistent **nextcloud folder not syncing windows** issue,
+If the stall persists, pause sync, rename the local folder, and let the client recreate it, then copy files back in small batches. Keep the renamed folder until sync completes so you can roll back. For a persistent **nextcloud folder not syncing windows** issue, [ask for help](/#consult) before deleting any local data.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) before deleting any local data.

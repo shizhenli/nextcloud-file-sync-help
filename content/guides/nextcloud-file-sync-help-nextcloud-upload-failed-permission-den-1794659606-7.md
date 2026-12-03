@@ -37,8 +37,6 @@ Create a small test text file directly in the target folder from the web interfa
 
 Before changing sharing settings, record the current permissions so you can restore them. If a re-add makes things worse, remove the new connection and reconnect the original folder.
 
-If the **nextcloud upload failed permission denied** error continues after these checks,
+If the **nextcloud upload failed permission denied** error continues after these checks, [ask for help](/#consult) with the exact error text and folder path.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with the exact error text and folder path.

@@ -35,8 +35,6 @@ Create a small test file in the sync root. If it uploads within a minute and the
 
 Before deleting any conflict file, copy it to a safe folder outside the sync tree. If a removal causes data loss, restore that copy and re-add it.
 
-For a controlled diagnosis of your setup,
+For a controlled diagnosis of your setup, [ask for help](/#consult). This is the practical path for **Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts**.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult). This is the practical path for **Nextcloud Sync Stuck: Check Status, Permissions, and Conflicts**.

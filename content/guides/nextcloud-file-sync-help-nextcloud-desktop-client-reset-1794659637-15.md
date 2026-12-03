@@ -27,8 +27,6 @@ If the address and proxy are correct and the check still fails, close the client
 
 After signing in, watch the tray icon for a green check and confirm a small test file syncs both ways. If the icon returns to offline, restore the renamed folder to undo the reset and collect the client log for deeper diagnosis.
 
-If the offline state persists after these steps,
+If the offline state persists after these steps, [ask for help](/#consult) with your client log and server URL.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client log and server URL.

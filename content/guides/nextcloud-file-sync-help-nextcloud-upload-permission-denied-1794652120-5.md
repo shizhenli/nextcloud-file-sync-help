@@ -29,8 +29,6 @@ Create a new text file locally and upload it into the target folder through the 
 
 ## Rollback and recovery
 
-Before changing ownership or permissions, record the current values so you can restore them. If a change makes the folder inaccessible, revert to the recorded settings and resync. For persistent cases,
+Before changing ownership or permissions, record the current values so you can restore them. If a change makes the folder inaccessible, revert to the recorded settings and resync. For persistent cases, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

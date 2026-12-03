@@ -33,8 +33,6 @@ Create a small test file inside the shared folder locally. Watch the Activity ta
 
 ## Rollback and recovery
 
-Before changing permissions or removing locks, note the original share settings. If a fix makes things worse, restore those settings and pause sync on the folder until you can review the logs. For hands-on help,
+Before changing permissions or removing locks, note the original share settings. If a fix makes things worse, restore those settings and pause sync on the folder until you can review the logs. For hands-on help, [ask for help](/#consult).
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult).

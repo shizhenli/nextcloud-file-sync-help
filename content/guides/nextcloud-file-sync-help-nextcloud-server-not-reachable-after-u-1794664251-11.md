@@ -31,8 +31,6 @@ Create a small test file in the client's sync folder. If it appears on the serve
 
 If the update changed server configuration, restore the previous config file or certificate from backup. For the client, you can remove and re-add the account without deleting local files.
 
-If these steps do not resolve the **nextcloud server not reachable after update**,
+If these steps do not resolve the **nextcloud server not reachable after update**, [ask for help](/#consult) with your client logs and server version.
 
 ![Network server cabling representing the Nextcloud storage backend](/images/service-detail-960.webp "Nextcloud two-way sync verification")
-
-[Ask for help](/#consult) with your client logs and server version.
