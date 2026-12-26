@@ -1,13 +1,13 @@
 ---
 title: "Nextcloud Server Not Reachable After Update: Windows Client Checks"
 description: "Isolate whether the Windows client, DNS, TLS, or the server is at fault after a Nextcloud update, then repair safely with a rollback path."
-seo_title: "Nextcloud Server Not Reachable After Update: Windows Client Triage"
+seo_title: "Nextcloud Unreachable After Update: Windows Client Fix"
 seo_description: "Isolate whether the Windows client, DNS, TLS, or the server is at fault after a Nextcloud update, then repair safely with a rollback path."
 keywords:
   - "nextcloud server not reachable after update"
 date: "2026-11-17T09:03:40+08:00"
 publishDate: "2026-11-17T09:03:40+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "File Sync"

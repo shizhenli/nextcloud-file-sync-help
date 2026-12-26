@@ -1,13 +1,13 @@
 ---
 title: "Nextcloud Server Not Reachable: Diagnose the Server Side After an Update"
 description: "Trace a Nextcloud server not reachable error after an update: triage signals, PHP and web server logs, safe repair, and a rollback path."
-seo_title: "Nextcloud Server Not Reachable After Update: Server-Side Diagnosis"
+seo_title: "Nextcloud Server Not Reachable: Server-Side Diagnosis"
 seo_description: "Trace a Nextcloud server not reachable error after an update: triage signals, PHP and web server logs, safe repair, and a rollback path."
 keywords:
   - "nextcloud server not reachable"
 date: "2026-11-15T18:40:26+08:00"
 publishDate: "2026-11-15T18:40:26+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "File Sync"
